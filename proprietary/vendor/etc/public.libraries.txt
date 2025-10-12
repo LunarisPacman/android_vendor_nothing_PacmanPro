@@ -5,7 +5,6 @@ libarmnn_ndk.mtk.vndk.so
 libmpbase.so 64
 libarcsoft_portrait_super_night_raw.so 64
 libarcsoft_super_night_raw.so 64
-libarcsoft_dark_vision_raw.so 64
 libarcsoft_beautyshot.so 64
 libarcsoft_singlecam_bokeh.so 64
 libarcsoft_hdr_detection.so 64
@@ -29,4 +28,3 @@ libneuron_runtime.6.so 64
 libapu_mdw.so 64
 libapu_mdw_batch.so 64
 libstmobile_rater.so 64
-libcamxextension_night.so 64
