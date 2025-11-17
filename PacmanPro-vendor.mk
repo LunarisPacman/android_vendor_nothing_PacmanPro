@@ -39,5 +39,4 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     com.nothing.node.rawhdr \
-    libntcamcore \
-    vendor.noth.hardware.camera-service
+    libntcamcore
